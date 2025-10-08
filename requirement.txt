@@ -1,0 +1,6 @@
+pip freeze > requirements.txt
+numpy==2.0.1
+pandas==2.2.2
+scikit-learn==1.5.2
+streamlit==1.39.0
+joblib==1.4.2
