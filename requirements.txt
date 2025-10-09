@@ -1,3 +1,5 @@
-joblib
-numpy
 streamlit
+numpy
+scikit-learn
+joblib
+
